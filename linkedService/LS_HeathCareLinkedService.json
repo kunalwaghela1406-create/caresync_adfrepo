@@ -1,0 +1,10 @@
+{
+	"name": "LS_HeathCareLinkedService",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://storagehealthcareadf.dfs.core.windows.net/"
+		}
+	}
+}
